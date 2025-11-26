@@ -1,0 +1,74 @@
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    background-color: #fff4e6;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.card {
+    display: flex;
+    flex-direction: row;
+    background-color: #fffaf2;
+    border: 1px solid #f2d6b3;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    border-radius: 12px;
+    overflow: hidden;
+    width: 90%;
+    max-width: 800px;
+}
+.photo {
+    background-color: #f9d5a7; /* Você pode manter ou remover essa cor de fundo */
+    width: 40%;
+    aspect-ratio: 1 / 1; /* Mantém o quadrado */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    position: relative;
+}
+
+.photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* Faz a imagem preencher o quadrado sem distorcer */
+    object-position: center; /* Centraliza o foco da imagem */
+}
+.details {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 60%;
+    box-sizing: border-box;
+}
+.bio h2 {
+    margin-top: 0;
+    color: #b86428;
+}
+.bio p {
+    margin-bottom: 20px;
+    color: #5c3a1a;
+    line-height: 1.5;
+}
+.contact p {
+    margin: 5px 0;
+    color: #5c3a1a;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .card {
+        flex-direction: column;
+        width: 90%;
+    }
+    .photo {
+        width: 100%;
+        height: 200px;
+    }
+    .details {
+        width: 100%;
+    }
+}
